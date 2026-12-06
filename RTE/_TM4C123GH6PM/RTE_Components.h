@@ -3,8 +3,8 @@
  * Auto generated Run-Time-Environment Configuration File
  *      *** Do not modify ! ***
  *
- * Project: 'project1' 
- * Target:  'Target 1' 
+ * Project: 'smart_gate_rtos' 
+ * Target:  'TM4C123GH6PM' 
  */
 
 #ifndef RTE_COMPONENTS_H
