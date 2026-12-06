@@ -1,0 +1,41 @@
+# Keil uVision / MDK-ARM build outputs
+Objects/
+Listings/
+DebugConfig/
+*.axf
+*.bin
+*.crf
+*.d
+*.dep
+*.hex
+*.htm
+*.iex
+*.lnp
+*.lst
+*.map
+*.o
+*.obj
+*.sbr
+*.sct
+*.tra
+
+# Keil uVision per-user / auto-generated IDE files
+*.uvguix.*
+*.uvoptx
+*.uvopt
+*.bak
+*.scvd
+*.dbgconf
+JLinkLog.txt
+EventRecorderStub.scvd
+
+# Keil RTE pack upgrade backups
+*.base@*
+
+# Editor & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
