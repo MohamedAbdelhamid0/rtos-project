@@ -202,7 +202,7 @@ For full scheduling analysis, critical section boundaries, and state transition 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/MohamedAbdelhamid0/rtos-project.git
+   git clone https://github.com/MohamedAbdelhamid0/tm4c123-freertos-smart-gate.git
    ```
 2. Open `smart_gate_rtos.uvprojx` in **Keil uVision 5**.
 3. Ensure target **`TM4C123GH6PM`** is selected and press **F7** (Build) to compile.
